@@ -1,0 +1,28 @@
+{
+  "_note": "字段字典、五要素状态表与 TODO 模板（示例不冒充正式案例结果）。result.json 按此结构产出。",
+  "reproducibility_example": {
+    "category": "instrument",
+    "status": "completed",
+    "detail": "共聚焦显微镜（Leica SP8，Leica Microsystems）"
+  },
+  "todo_example": {
+    "category": "reagent",
+    "item": "一抗厂商与货号",
+    "location": "试剂小节第 2 句",
+    "needed": "厂商/货号/稀释比",
+    "reason": "原文只写了抗体名称，未给来源"
+  },
+  "result_fields": {
+    "case_id": "<from /input/case.json>",
+    "status": "success | partial | failed",
+    "output_contract": {},
+    "methods_section": "<补全后的方法段正文，含 TODO 标注>",
+    "reproducibility": [
+      {"category": "reagent|instrument|software|randomization_blinding|data_availability", "status": "present|completed|todo", "detail": ""}
+    ],
+    "todos": [{"category": "", "item": "", "location": "", "needed": "", "reason": ""}],
+    "sources": [],
+    "uncertainty": [],
+    "change_log": []
+  }
+}
