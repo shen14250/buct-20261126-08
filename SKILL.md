@@ -48,17 +48,20 @@ description: "Complete the reproducibility elements of an incomplete methods sec
 
 ### 第 7 步 输出结构化结果
 
+status 由校验结果决定，不由乐观决定：五类要素全部补齐且无 TODO 时为 success；仍有 TODO 时为 partial；找不到方法段原文时为 failed。
+
 写 /app/output/result.json，必须是合法 JSON，必含：
 
 - case_id、status（success/partial/failed）、output_contract 中每个字段。
 - methods_section：补全后的方法段正文（含 TODO 标注，可编辑）。
 - reproducibility：五类要素逐项状态（category、status：present/completed/todo、detail）。
 - todos：缺失项（category、item、location、needed、reason）。
+- verification：实际执行的检查逐条记录（check、status：pass/fail、note）。
 - sources（实际材料路径）、uncertainty、change_log。
 
 ## 自检清单
 
-核对：五类要素是否逐项覆盖；补的信息是否都来自原文；缺项是否都 TODO 且指明缺什么与补在哪；是否虚构了品牌、货号、版本号、种子或链接；随机化与盲法、数据可用性是否明确；result.json 是否合法 JSON 且含 output_contract 全字段与 case_id。
+核对并逐条写入 result.json 的 verification：五类要素是否逐项覆盖；补的信息是否都来自原文；缺项是否都 TODO 且指明缺什么与补在哪；是否虚构了品牌、货号、版本号、种子或链接；随机化与盲法、数据可用性是否明确；result.json 是否合法 JSON 且含 output_contract 全字段与 case_id；status 是否与校验结果一致。
 
 ## 异常处理
 
