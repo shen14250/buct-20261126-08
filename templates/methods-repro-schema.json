@@ -12,6 +12,11 @@
     "needed": "厂商/货号/稀释比",
     "reason": "原文只写了抗体名称，未给来源"
   },
+  "verification_example": {
+    "check": "五类要素覆盖",
+    "status": "pass",
+    "note": "试剂来源、仪器型号、软件版本、随机化与盲法、数据可用性均已检查"
+  },
   "result_fields": {
     "case_id": "<from /input/case.json>",
     "status": "success | partial | failed",
@@ -21,6 +26,7 @@
       {"category": "reagent|instrument|software|randomization_blinding|data_availability", "status": "present|completed|todo", "detail": ""}
     ],
     "todos": [{"category": "", "item": "", "location": "", "needed": "", "reason": ""}],
+    "verification": [{"check": "", "status": "pass|fail", "note": ""}],
     "sources": [],
     "uncertainty": [],
     "change_log": []
